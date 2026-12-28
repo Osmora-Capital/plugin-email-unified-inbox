@@ -1,0 +1,33 @@
+{
+	"name": "@osmoramails/plugin-email-unified-inbox",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./ui": "./src/ui.tsx"
+	},
+	"osmoramails": {
+		"id": "email-unified-inbox",
+		"name": "Unified inbox menu",
+		"description": "A left menu with all inboxes combined on top and each inbox listed below.",
+		"kind": "feature",
+		"requires": {
+			"app-email": "^1.0.0"
+		},
+		"osmoramails": ">=0.6.0",
+		"sdk": "^1.0.0",
+		"capabilities": [
+			"storage"
+		],
+		"repository": "Osmora-Capital/plugin-email-unified-inbox"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*"
+	},
+	"peerDependencies": {
+		"next": "*",
+		"react": "*"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
